@@ -1,1 +1,2 @@
-# MYO202-BASH-PROJECT
+# MYO202 Odev - Bu proje donanim loglarini sifreler
+
